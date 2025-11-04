@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+      "weather": {
+        "command": "uv",
+        "args": [
+          "--directory",
+          "C:\\Users\\<your-username>\\anthropic-mcp-demo\\mcp-weather-server",
+          "run",
+          "weather.py"
+        ]
+      }
+    }
+}
